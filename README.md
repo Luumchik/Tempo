@@ -21,6 +21,17 @@ English · [Русский](README.ru.md)
 
 Tempo lives in your menu bar and window and quietly records which apps you use and for how long. It turns that into clear charts, helps you hit a daily productivity goal, blocks distracting apps when you need to concentrate, and shows live system stats, including temperatures and fan control. All data stays on your Mac.
 
+<p align="center">
+  <img src="docs/overview.png" width="800" alt="Overview">
+</p>
+
+<table>
+  <tr>
+    <td><img src="docs/focus.png" alt="Focus"></td>
+    <td><img src="docs/system.png" alt="System"></td>
+  </tr>
+</table>
+
 ## Features
 
 - **Overview.** Today's productive time against your goal, a category donut chart and an hourly timeline.
