@@ -26,9 +26,9 @@ Tempo lives in your menu bar and window and quietly records which apps you use a
 - **Overview.** Today's productive time against your goal, a category donut chart and an hourly timeline.
 - **Apps.** Time per app, automatically sorted into categories (Work, Study, Creative, Communication, Browsing, Entertainment, System, Other). Every app is marked productive, neutral or distracting, and you can override any of them.
 - **Focus.** Focus sessions of 25, 50, 90 or 120 minutes. While a session runs, apps on your block list can't be opened. You can block always or only during sessions, include everything Tempo considers distracting, and choose to hide or quit the blocked app. Blocked attempts are counted.
-- **History.** Browse previous days and weeks, and see your streak of days when the goal was reached.
+- **History.** Browse previous days and see your streak of days when the goal was reached.
 - **System.** Live CPU load, top processes, battery (charge, cycles, health), temperature sensors grouped by component, and **fan speed control** through the SMC.
-- **Menu bar mini view.** The current timer, focus status and quick actions without opening the main window.
+- **Menu bar mini view.** Today's progress, focus status, a one-click 25-minute focus and quick actions without opening the main window.
 - **Idle detection.** Time is not counted while you're away, asleep or while the screen is off.
 - **10 interface languages.** English, 中文, हिन्दी, Español, Français, العربية, বাংলা, Português, Русский and اردو, with right-to-left layout for Arabic and Urdu. The language follows the system by default.
 - **Light, dark and system themes.**
@@ -94,13 +94,6 @@ To add a language:
 
 1. Add an entry to `Lang.all` in `Lang.swift`.
 2. Add a dictionary for its code in `Translations.swift`.
-
-## Roadmap
-
-- [ ] Signed and notarized release builds
-- [ ] Weekly and monthly reports
-- [ ] Per-project time tracking
-- [ ] Widgets
 
 ## Author
 
