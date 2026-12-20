@@ -1,0 +1,241 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		B36C604ED753262AA74E1B61 /* TempoApp.swift */ = {isa = PBXBuildFile; fileRef = 458865535A7F855D9E68CF13; };
+		6E634450BEDDC3123213A1F3 /* Model.swift */ = {isa = PBXBuildFile; fileRef = BFE4268CF2388584C0F767A2; };
+		EE79E28E8037D07B6B4F185B /* Tracker.swift */ = {isa = PBXBuildFile; fileRef = 4F35E24B5C1E5CEB2DD5354F; };
+		74624BEF5FAB3FE67D0CD7A9 /* Views.swift */ = {isa = PBXBuildFile; fileRef = 070E725FFEAB3EFB20036DC3; };
+		A775B9648562BC1F72C3AFAB /* System.swift */ = {isa = PBXBuildFile; fileRef = FA5AFE559413621182447AB1; };
+		9A7E3C1B5D2F48E6A0C4B813 /* Focus.swift */ = {isa = PBXBuildFile; fileRef = 5D1C9A3E7B2F40A6C8E10F37; };
+		7F2A6D9C4E1B4083A9C5D7E2 /* Lang.swift */ = {isa = PBXBuildFile; fileRef = C3E8B1F2A94D4670B5D2E6A1; };
+		92BD27EEFD8E8B17905318D6 /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = 60FA72A05281DB7609019B18; };
+		C41D7E92A05B4F63B8E2D017 /* Fan.swift */ = {isa = PBXBuildFile; fileRef = D82A6F1B3C7E49A5B0F4E653; };
+		A1B2C3D4E5F60718293A4B5C /* Translations.swift */ = {isa = PBXBuildFile; fileRef = 1F2E3D4C5B6A79880716A5B4; };
+		B2C3D4E5F6071829304B5C6D /* Theme.swift */ = {isa = PBXBuildFile; fileRef = 2A3B4C5D6E7F80910A1B2C3D; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+		458865535A7F855D9E68CF13 /* TempoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TempoApp.swift; sourceTree = "<group>"; };
+		BFE4268CF2388584C0F767A2 /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		4F35E24B5C1E5CEB2DD5354F /* Tracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tracker.swift; sourceTree = "<group>"; };
+		070E725FFEAB3EFB20036DC3 /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
+		FA5AFE559413621182447AB1 /* System.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = System.swift; sourceTree = "<group>"; };
+		5D1C9A3E7B2F40A6C8E10F37 /* Focus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Focus.swift; sourceTree = "<group>"; };
+		C3E8B1F2A94D4670B5D2E6A1 /* Lang.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lang.swift; sourceTree = "<group>"; };
+		60FA72A05281DB7609019B18 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D6E4A9B6646C62FC48BAA6DD /* Tempo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Tempo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D82A6F1B3C7E49A5B0F4E653 /* Fan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fan.swift; sourceTree = "<group>"; };
+		1F2E3D4C5B6A79880716A5B4 /* Translations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Translations.swift; sourceTree = "<group>"; };
+		2A3B4C5D6E7F80910A1B2C3D /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+/* Begin PBXFrameworksBuildPhase section */
+		2609344FA76552A3EDB5D460 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXGroup section */
+		B19911C44BD755AB4F173858 = {
+			isa = PBXGroup;
+			children = (
+				AAE3C71672121C2397F9F81F,
+				3936A56E033FE156B0D38F79,
+			);
+			sourceTree = "<group>";
+		};
+		AAE3C71672121C2397F9F81F /* Tempo */ = {
+			isa = PBXGroup;
+			children = (
+				458865535A7F855D9E68CF13 /* TempoApp.swift */,
+				BFE4268CF2388584C0F767A2 /* Model.swift */,
+				4F35E24B5C1E5CEB2DD5354F /* Tracker.swift */,
+				070E725FFEAB3EFB20036DC3 /* Views.swift */,
+				FA5AFE559413621182447AB1 /* System.swift */,
+				5D1C9A3E7B2F40A6C8E10F37 /* Focus.swift */,
+				C3E8B1F2A94D4670B5D2E6A1 /* Lang.swift */,
+				2A3B4C5D6E7F80910A1B2C3D /* Theme.swift */,
+				1F2E3D4C5B6A79880716A5B4 /* Translations.swift */,
+				D82A6F1B3C7E49A5B0F4E653 /* Fan.swift */,
+				60FA72A05281DB7609019B18 /* Assets.xcassets */,
+			);
+			path = Tempo;
+			sourceTree = "<group>";
+		};
+		3936A56E033FE156B0D38F79 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D6E4A9B6646C62FC48BAA6DD,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+		058DE92451763E137316DF3A /* Tempo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4FDEDDB85F44EE6EF00C9C40;
+			buildPhases = (
+				25D902C24283AB8CFBAC54DF,
+				2609344FA76552A3EDB5D460,
+				9B207167E5381C47682C6B4F,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Tempo;
+			productName = Tempo;
+			productReference = D6E4A9B6646C62FC48BAA6DD;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+		CB6DAE4AACED8B05A8E421DF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 9C95319BF274672D6EAE7EB9;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B19911C44BD755AB4F173858;
+			productRefGroup = 3936A56E033FE156B0D38F79;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				058DE92451763E137316DF3A,
+			);
+		};
+/* End PBXProject section */
+/* Begin PBXResourcesBuildPhase section */
+		9B207167E5381C47682C6B4F = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				92BD27EEFD8E8B17905318D6 /* Assets.xcassets */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+		25D902C24283AB8CFBAC54DF = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B36C604ED753262AA74E1B61 /* TempoApp.swift */,
+				6E634450BEDDC3123213A1F3 /* Model.swift */,
+				EE79E28E8037D07B6B4F185B /* Tracker.swift */,
+				74624BEF5FAB3FE67D0CD7A9 /* Views.swift */,
+				A775B9648562BC1F72C3AFAB /* System.swift */,
+				9A7E3C1B5D2F48E6A0C4B813 /* Focus.swift */,
+				7F2A6D9C4E1B4083A9C5D7E2 /* Lang.swift */,
+				B2C3D4E5F6071829304B5C6D /* Theme.swift */,
+				A1B2C3D4E5F60718293A4B5C /* Translations.swift */,
+				C41D7E92A05B4F63B8E2D017 /* Fan.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+/* Begin XCBuildConfiguration section */
+		B69466B536F8CE43B6356EC1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		64E1E1CBE1CA8E88EF3A838A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		626726E60BD1215F36719A30 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Tempo;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Tempo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E7D707A26E7F7B6FF52C489C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Tempo;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Tempo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+		9C95319BF274672D6EAE7EB9 /* Build configuration list for PBXProject "Tempo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B69466B536F8CE43B6356EC1,
+				64E1E1CBE1CA8E88EF3A838A,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4FDEDDB85F44EE6EF00C9C40 /* Build configuration list for PBXNativeTarget "Tempo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				626726E60BD1215F36719A30,
+				E7D707A26E7F7B6FF52C489C,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CB6DAE4AACED8B05A8E421DF;
+}
